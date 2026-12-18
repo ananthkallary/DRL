@@ -2,8 +2,6 @@
 
 *The whole subject told as one continuous story, using one everyday example from the first page to the last. The goal is that you can explain this to someone over coffee, without notes, and have it make sense to them.*
 
-There are no solved sums in this document. Textbooks and lecture notes already have those. This one holds the thing they assume you already have: the picture underneath.
-
 > [!NOTE]
 > **THE TECHNICAL NAME**
 >
